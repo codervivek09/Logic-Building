@@ -4,4 +4,4 @@ let Ans = 0;
 
 Ans = No1 + No2;
 
-console.log(Ans)
+console.log(Ans);
